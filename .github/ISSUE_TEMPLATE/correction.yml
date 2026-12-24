@@ -1,0 +1,16 @@
+name: Corriger ou retirer un totem
+description: Une erreur, un problème de droits, un retrait
+title: "[Correction] "
+body:
+  - type: input
+    id: totem
+    attributes:
+      label: Commune et totem concernés
+    validations:
+      required: true
+  - type: textarea
+    id: demande
+    attributes:
+      label: Ta demande
+    validations:
+      required: true

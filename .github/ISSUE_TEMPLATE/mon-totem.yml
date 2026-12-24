@@ -1,0 +1,46 @@
+name: Proposer mon totem
+description: Le totem de ta commune
+title: "[Totem] "
+labels: ["totem"]
+body:
+  - type: input
+    id: commune
+    attributes:
+      label: Commune et département
+    validations:
+      required: true
+  - type: input
+    id: totem
+    attributes:
+      label: Ton totem
+      placeholder: Un objet, un animal, un plat, une légende, une statue…
+    validations:
+      required: true
+  - type: textarea
+    id: pourquoi
+    attributes:
+      label: Pourquoi lui ?
+    validations:
+      required: true
+  - type: textarea
+    id: image
+    attributes:
+      label: Une image (facultatif)
+      description: Glisse ici un dessin, une photo ou un rendu. Retire la localisation de tes photos.
+  - type: input
+    id: modele
+    attributes:
+      label: Lien vers un modèle 3D (facultatif)
+  - type: input
+    id: auteur
+    attributes:
+      label: Nom ou pseudo à créditer (facultatif)
+  - type: checkboxes
+    id: accord
+    attributes:
+      label: Avant d’envoyer
+      options:
+        - label: J’ai le droit de partager ce que je propose, sans personne reconnaissable, logo ni marque.
+          required: true
+        - label: J’accepte les conditions de CONTRIBUTING.md.
+          required: true
