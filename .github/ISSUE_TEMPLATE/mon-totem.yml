@@ -31,6 +31,7 @@ body:
     id: modele
     attributes:
       label: Lien vers un modèle 3D (facultatif)
+      description: Un fichier totem.glb qui suit les règles de https://github.com/Open3DWorld/openworldfrance/blob/main/docs/STRUCTURE.md#le-totem
   - type: input
     id: auteur
     attributes:

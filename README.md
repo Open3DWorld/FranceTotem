@@ -14,6 +14,12 @@ Un objet, un animal, un plat, une légende, une statue : ce qui fait dire « ça
 
 Tu connais Git ? Tu peux aussi ouvrir une pull request : voir [totems/](totems/).
 
+## Ton totem en 3D
+
+Une image suffit pour proposer un totem. Pour le poser sur la carte de France, il faut aussi un `totem.glb` : base à y = 0, 6,5 × 10 × 6,5 au plus, 30 000 triangles, 1 Mo, couleurs à plat sans texture.
+
+Les règles détaillées et l’outil de contrôle sont dans [la structure OpenWorldFrance](https://github.com/Open3DWorld/openworldfrance/blob/main/docs/STRUCTURE.md#le-totem). Premier exemple complet : [les Trois Grâces de Montpellier](totems/34-montpellier).
+
 ## Les règles
 
 - **Un lien avec un lieu réel** : une commune, un village, un quartier.
